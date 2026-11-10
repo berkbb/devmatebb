@@ -1,8 +1,8 @@
 {
     "name": "devmatebb-vscode-theme",
     "displayName": "DevmateBB",
-    "description": "Custom VS Code theme by BB.",
-    "version": "0.0.1",
+    "description": "Custom VS Code & Zed theme by BB.",
+    "version": "0.0.2",
     "publisher": "berkbb",
     "engines": {
         "vscode": "^1.54.0"
@@ -38,17 +38,17 @@
             {
                 "label": "DevmateBB",
                 "uiTheme": "vs-dark",
-                "path": "./themes/DevmateBB-color-theme.json"
+                "path": "./vscode-themes/DevmateBB-color-theme.json"
             },
             {
                 "label": "DevmateBB Vibrant",
                 "uiTheme": "vs-dark",
-                "path": "./themes/DevmateBB-vibrant-color-theme.json"
+                "path": "./vscode-themes/DevmateBB-vibrant-color-theme.json"
             },
             {
                 "label": "DevmateBB Soft",
                 "uiTheme": "vs-dark",
-                "path": "./themes/DevmateBB-soft-color-theme.json"
+                "path": "./vscode-themes/DevmateBB-soft-color-theme.json"
             }
         ]
     }

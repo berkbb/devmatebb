@@ -1,0 +1,7 @@
+id = "devmatebb-theme"
+name = "DevmateBB Theme"
+version = "0.0.2"
+schema_version = 1
+authors = ["Berk Babadoğan <https://github.com/berkbb>"]
+description = "A modern, clean dark theme based on the official Android Material 3 dark color palette (Standard, Vibrant, and Soft variants)."
+repository = "https://github.com/berkbb/devmatebb"
