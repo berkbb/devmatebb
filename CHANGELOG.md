@@ -2,6 +2,12 @@
 
 All notable changes to the `DevmateBB` theme extension (VS Code & Zed) will be documented in this file.
 
+## [0.0.4] - 2026-12-17
+
+### Changed
+
+- **New Preview Screenshots:** README now shows up-to-date previews of the dark (`main.png`) and light (`main-light.png`) variants.
+
 ## [0.0.3] - 2026-12-17
 
 ### Added
