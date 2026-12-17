@@ -8,4 +8,5 @@ themes/**
 palettes.json
 scripts/**
 main.png
+main-light.png
 *.vsix
