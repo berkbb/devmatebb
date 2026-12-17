@@ -10,7 +10,9 @@
 
 **DevmateBB** is a modern, clean dark & light theme for **Visual Studio Code** and **Zed**, built around the official **Android Material 3** color palette.
 
-![DevmateBB Theme Preview](https://raw.githubusercontent.com/berkbb/devmatebb/refs/heads/main/main.png)
+![DevmateBB Dark Preview](https://raw.githubusercontent.com/berkbb/devmatebb/refs/heads/main/main.png)
+
+![DevmateBB Light Preview](https://raw.githubusercontent.com/berkbb/devmatebb/refs/heads/main/main-light.png)
 
 ## Features
 
