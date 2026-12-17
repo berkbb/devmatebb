@@ -2,7 +2,7 @@
     "name": "devmatebb-vscode-theme",
     "displayName": "DevmateBB",
     "description": "Custom VS Code & Zed theme by BB.",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "publisher": "berkbb",
     "engines": {
         "vscode": "^1.54.0"
@@ -17,7 +17,7 @@
     },
     "icon": "devmateicon.png",
     "galleryBanner": {
-        "color": "#343434",
+        "color": "#141218",
         "theme": "dark"
     },
     "categories": [
@@ -30,9 +30,15 @@
     "keywords": [
         "berkbb",
         "dark",
+        "light",
+        "material",
         "theme",
         "devmate"
     ],
+    "scripts": {
+        "build": "python3 scripts/build.py",
+        "test": "python3 scripts/build.py --check"
+    },
     "contributes": {
         "themes": [
             {
@@ -49,6 +55,11 @@
                 "label": "DevmateBB Soft",
                 "uiTheme": "vs-dark",
                 "path": "./vscode-themes/DevmateBB-soft-color-theme.json"
+            },
+            {
+                "label": "DevmateBB Light",
+                "uiTheme": "vs",
+                "path": "./vscode-themes/DevmateBB-light-color-theme.json"
             }
         ]
     }

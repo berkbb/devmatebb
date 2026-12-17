@@ -2,6 +2,23 @@
 
 All notable changes to the `DevmateBB` theme extension (VS Code & Zed) will be documented in this file.
 
+## [0.0.3] - 2026-12-17
+
+### Added
+
+- **New Light Variant (`DevmateBB Light`):** Official Material 3 light theme (`#FEF7FF` surface, `#6750A4` primary accent) for both VS Code and Zed.
+- **Single-Source-of-Truth Generator & WCAG Validator:** Added `palettes.json` and `scripts/build.py` (`npm run build` / `npm test`) to generate all 4 VS Code themes and the Zed `v0.2.0` family while enforcing WCAG AA contrast and variant parity.
+- **Modern VS Code & Zed UI Coverage:** Added full styling for suggest/hover widgets, quick input, command center, menus, breadcrumbs, sticky scroll, inlay hints, bracket pair colorization, Git decorations, merge conflicts, chat/inline chat panels, and Zed `version_control.*` + `search.active_match_background`.
+- **Expanded Syntax Highlighting:** Added 30 TextMate scopes (Markdown, JSON/YAML, CSS/SCSS, operators, punctuation, properties, decorators, diffs) and expanded semantic tokens.
+
+### Fixed
+
+- **Button Hover Contrast:** Fixed unreadable button hover states (1.41:1 → ≥ 10:1) across all dark variants.
+- **Active Line & Diff Transparency:** Replaced opaque `#49454f` active line and diff highlights in VS Code with semi-transparent Material 3 tints and semantic green/red diff tints.
+- **Terminal ANSI 16 Colors:** Replaced unreadable dark magenta/cyan and duplicated bright colors with distinct, WCAG-verified Material 3 harmonized ANSI palettes in both VS Code and Zed.
+- **Variant Surface Parity:** Eliminated `#141218` gutter/minimap/bar strips in `DevmateBB Vibrant` (true `#000000` AMOLED) and `DevmateBB Soft` (`#1E1B22`), and tuned syntax saturation per variant.
+- **Packaging Hygiene:** Removed committed `.vsix` binary, ignored `*.vsix`, and excluded preview/build files in `.vscodeignore`.
+
 ## [0.0.2] - 2026-11-10
 
 ### Added

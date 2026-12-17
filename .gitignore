@@ -1,2 +1,5 @@
 .DS_Store
 *.bak
+*.vsix
+__pycache__/
+*.pyc
