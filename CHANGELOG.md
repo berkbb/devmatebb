@@ -2,6 +2,12 @@
 
 All notable changes to the `DevmateBB` theme extension (VS Code & Zed) will be documented in this file.
 
+## [0.0.6] - 2026-12-18
+
+### Changed
+
+- **Separate Zed Icon Extension:** The Zed icon theme moved to `icon-theme/` and is published as its own extension (`devmatebb-icons`), because Zed does not accept themes and icon themes in one extension. The SVG files moved with it to `icon-theme/icons/`; the VS Code icon themes are unchanged for users.
+
 ## [0.0.5] - 2026-12-18
 
 ### Added
