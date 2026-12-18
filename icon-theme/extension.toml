@@ -1,6 +1,6 @@
 id = "devmatebb-icons"
 name = "DevmateBB Icons"
-version = "0.0.6"
+version = "0.0.7"
 schema_version = 1
 authors = ["Berk Babadoğan <https://github.com/berkbb>"]
 description = "File and folder icons for the DevmateBB theme: Material Symbols and language monograms in dark and light sets."
