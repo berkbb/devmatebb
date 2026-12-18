@@ -33,6 +33,7 @@
         "light",
         "material",
         "theme",
+        "icons",
         "devmate"
     ],
     "scripts": {
@@ -60,6 +61,20 @@
                 "label": "DevmateBB Light",
                 "uiTheme": "vs",
                 "path": "./vscode-themes/DevmateBB-light-color-theme.json"
+            }
+        ],
+        "iconThemes": [
+            {
+                "id": "devmatebb-icons",
+                "label": "DevmateBB Icons",
+                "path": "./vscode-themes/DevmateBB-icon-theme.json"
+            }
+        ],
+        "productIconThemes": [
+            {
+                "id": "devmatebb-product-icons",
+                "label": "DevmateBB Product Icons",
+                "path": "./vscode-themes/DevmateBB-product-icon-theme.json"
             }
         ]
     }
