@@ -2,11 +2,17 @@
 
 All notable changes to the `DevmateBB` theme extension (VS Code & Zed) will be documented in this file.
 
+## [0.0.8] - 2026-12-18
+
+### Changed
+
+- **More Language Logos:** AppleScript, Assembly, CUDA, Pascal, and Typst file icons now use Material Icon Theme logos (MIT, see `NOTICE`), bringing the logo set to 63 file icons.
+
 ## [0.0.7] - 2026-12-18
 
 ### Changed
 
-- **Language Logos:** 63 file icons (Swift, C#, Objective-C, C, C++, Python, Kotlin, Dart, TypeScript, JavaScript, Go, Rust, Java, Ruby, PHP, Clojure, D, Elixir, Q#, COBOL, Groovy, LaTeX, Protobuf, Pascal, Typst, and more) now use logos from Devicon, Developer Icons, Material Icon Theme, and the Microsoft QDK (all MIT, see `NOTICE`) recoloured from the palette instead of letter monograms.
+- **Language Logos:** 58 file icons (Swift, C#, Objective-C, C, C++, Python, Kotlin, Dart, TypeScript, JavaScript, Go, Rust, Java, Ruby, PHP, Clojure, D, Elixir, Q#, COBOL, Groovy, LaTeX, Protobuf, and more) now use logos from Devicon, Developer Icons, Material Icon Theme, and the Microsoft QDK (all MIT, see `NOTICE`) recoloured from the palette instead of letter monograms.
 
 ## [0.0.6] - 2026-12-18
 
