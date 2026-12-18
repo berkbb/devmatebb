@@ -2,6 +2,12 @@
 
 All notable changes to the `DevmateBB` theme extension (VS Code & Zed) will be documented in this file.
 
+## [0.0.7] - 2026-12-18
+
+### Changed
+
+- **Language Logos:** 58 file icons (Swift, C#, Objective-C, C, C++, Python, Kotlin, Dart, TypeScript, JavaScript, Go, Rust, Java, Ruby, PHP, Clojure, D, Elixir, Q#, COBOL, Groovy, LaTeX, Protobuf, and more) now use logos from Devicon, Developer Icons, Material Icon Theme, and the Microsoft QDK (all MIT, see `NOTICE`) recoloured from the palette instead of letter monograms.
+
 ## [0.0.6] - 2026-12-18
 
 ### Changed
